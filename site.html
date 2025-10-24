@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Images I post</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      color: #333;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>My Image Gallery</h1>
+  <div class="gallery">
+    <img src="https://i.pinimg.com/736x/87/e2/15/87e215959598f18685ebd3d6f3087395.jpg" alt="Vergil 1">
+    <img src="https://i.pinimg.com/736x/65/d4/29/65d429ff1551992d389f30b80789b654.jpg" alt="Caesar King 2">
+    <img src="https://i.pinimg.com/1200x/1c/05/a5/1c05a5dc9a5faf468b0d571410bc00b4.jpg" alt="Goku and Vegeta 3">
+    <img src="https://i.pinimg.com/736x/d3/9d/97/d39d97f3112167bc2f1b0682f3fe466c.jpg" alt="Shylily 4">
+  </div>
+</body>
+</html>
